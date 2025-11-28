@@ -1,0 +1,4 @@
+{
+  "name": "Enterprise White-Label AI Platform",
+  "description": "A multi-tenant, white-label conversational AI platform featuring document RAG, transactional data analysis, and tier-based feature gating (Standard, Advanced, Premium)."
+}
